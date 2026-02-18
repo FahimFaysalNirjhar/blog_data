@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is useState and how does it work in React?",
+    "answer": "useState is a React Hook that lets you add state to functional components. You call it with an initial state value, and it returns an array with two items: the current state value and a function to update it. When you call the updater function, React re-renders the component with the new state.",
+    "date": "2026-02-19"
+  },
+  {
+    "question": "What is the difference between props and state in React?",
+    "answer": "Props are read-only values passed from parent to child components, whereas state is a local data storage that a component can modify and manage on its own.",
+    "date": "2026-02-18"
+  },
+  {
+    "question": "What is the useEffect hook used for?",
+    "answer": "useEffect lets you perform side effects in functional components, such as fetching data, subscribing to events, or manually changing the DOM after render.",
+    "date": "2026-02-17"
+  },
+  {
+    "question": "What is the difference between controlled and uncontrolled components?",
+    "answer": "Controlled components have their form data controlled by React state, while uncontrolled components store data within the DOM itself.",
+    "date": "2026-02-16"
+  },
+  {
+    "question": "What is a React Hook?",
+    "answer": "A Hook is a special function that lets you 'hook into' React features like state and lifecycle in functional components without using classes.",
+    "date": "2026-02-15"
+  },
+  {
+    "question": "What is the difference between React context and Redux?",
+    "answer": "React Context provides a way to pass data through the component tree without prop drilling, suitable for light state sharing. Redux is a more complex state management library for global state, with strict patterns and middleware support.",
+    "date": "2026-02-14"
+  },
+  {
+    "question": "What is JSX?",
+    "answer": "JSX is a syntax extension for JavaScript that looks like HTML and is used to describe the UI structure in React. React converts it into JavaScript calls to create virtual DOM elements.",
+    "date": "2026-02-13"
+  },
+  {
+    "question": "What is the virtual DOM in React?",
+    "answer": "The virtual DOM is a lightweight JavaScript representation of the real DOM. React uses it to efficiently compute and apply updates, minimizing direct DOM manipulation for better performance.",
+    "date": "2026-02-12"
+  },
+  {
+    "question": "What is the difference between useEffect and useLayoutEffect?",
+    "answer": "useEffect runs after the render is painted on the screen, suitable for async operations. useLayoutEffect runs synchronously after all DOM mutations but before the browser paints, useful for reading layout or measuring DOM elements.",
+    "date": "2026-02-11"
+  },
+  {
+    "question": "What are React fragments and why are they used?",
+    "answer": "React Fragments let you group multiple elements without adding extra nodes to the DOM. Useful for returning multiple children from a component without a wrapper div.",
+    "date": "2026-02-10"
+  },
+  {
+    "question": "What is memoization in React?",
+    "answer": "Memoization is a technique to optimize performance by caching results of expensive function calls. React provides React.memo for component-level memoization and useMemo/useCallback hooks for functions and values.",
+    "date": "2026-02-09"
+  },
+  {
+    "question": "What is the difference between React Router's BrowserRouter and HashRouter?",
+    "answer": "BrowserRouter uses the HTML5 history API for clean URLs and requires server-side configuration. HashRouter uses the hash portion of the URL, which works entirely client-side without server setup.",
+    "date": "2026-02-08"
+  }
+]
